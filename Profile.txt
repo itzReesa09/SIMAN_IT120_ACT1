@@ -5,3 +5,9 @@ Gender: Female
 Age: 21
 Birthday: September 21,2004
 Contacts: 09124325624
+Birth Of Place: P-2 Taod Oy
+Religion: Roman Iglesia ni Cristo
+Father`s Name: Rolando Siman
+Occupation: Farmer
+Mather`s Name: Marialen Siman
+Occupation: Housewife
