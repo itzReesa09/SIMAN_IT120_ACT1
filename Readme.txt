@@ -1,0 +1,140 @@
+- FOLDER AND FILES
+
+Claresa@claresa09 MINGW64 ~ (main)
+$ mkdir SIMAN_IT120_Act1
+
+Claresa@claresa09 MINGW64 ~ (main)
+$ cd SIMAN_IT120_Act1
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ touch Profile.txt
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ touch Education.txt
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ touch Background.txt
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ touch Readme.txt
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ touch Test.py
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ git init
+Initialized empty Git repository in C:/Users/Claresa/SIMAN_IT120_Act1/.git/
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ git add .
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   Background.txt
+        new file:   Education.txt
+        new file:   Profile.txt
+        new file:   Readme.txt
+        new file:   Test.py
+
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ git commit -m "make 5 files"
+[main (root-commit) 3af2e95] make 5 files
+ 5 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 Background.txt
+ create mode 100644 Education.txt
+ create mode 100644 Profile.txt
+ create mode 100644 Readme.txt
+ create mode 100644 Test.py
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ git status
+On branch main
+nothing to commit, working tree clean
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   Background.txt
+        modified:   Education.txt
+        modified:   Profile.txt
+        modified:   Test.py
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ git add .
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ git commit -m "initial infos"
+[main 5231474] initial infos
+ 4 files changed, 14 insertions(+)
+
+
+- CREATE 4 BRANCHES
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ git branch SIMAN_B1
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ git branch SIMAN_B2
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ git branch SIMAN_B3
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ git branch SIMAN_B4
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ git branch
+  SIMAN_B1
+  SIMAN_B2
+  SIMAN_B3
+  SIMAN_B4
+* main
+
+
+- BRANCH 1
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ git checkout SIMAN_B1
+Switched to branch 'SIMAN_B1'
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (SIMAN_B1)
+$ git merge main
+Already up to date.
+
+Claresa@claresa09MINGW64 ~/SIMAN_IT120_Act1 (SIMAN_B1)
+$ git add Profile.txt
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (SIMAN_B1)
+$ git commit -m "add profile info"
+[SIMAN_B1 ecdbb74] add profile info
+ 1 file changed, 7 insertions(+), 1 deletion(-)
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (SIMAN_B1)
+$ git status
+On branch SIMAN_B1
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   Readme.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (SIMAN_B1)
+$ git add Readme.txt
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (SIMAN_B1)
+$ git commit -m "insert git commands"
+[SIMAN_B1 be92a80] insert git commands
+ 1 file changed, 122 insertions(+)
