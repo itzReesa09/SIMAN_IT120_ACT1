@@ -135,6 +135,6 @@ Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (SIMAN_B1)
 $ git add Readme.txt
 
 Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (SIMAN_B1)
-$ git commit -m "insert git commands"
+$ git commit -m "Branch1 commands"
 [SIMAN_B1 be92a80] insert git commands
  1 file changed, 122 insertions(+)
