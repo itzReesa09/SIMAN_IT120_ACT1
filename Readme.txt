@@ -289,3 +289,38 @@ Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (SIMAN_B4)
 $ git commit -m "branch4 commands"
 [SIMAN_B4 7590821] branch4 commands
  1 file changed, 28 insertions(+)
+
+
+- ALL INFORMATIONS IN MAIN
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (SIMAN_B4)
+$ git checkout main
+Switched to branch 'main'
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ git checkout SIMAN_B1 -- Profile.txt
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ git checkout SIMAN_B2 -- Education.txt
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ git checkout SIMAN_B3 -- Background.txt
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ git checkout SIMAN_B4 -- Readme.txt
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ git status
+On branch main
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   Background.txt
+        modified:   Education.txt
+        modified:   Profile.txt
+        modified:   Readme.txt
+
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (main)
+$ git commit -m "all informations"
+[main d07d5df] all informations
+ 4 files changed, 309 insertions(+), 3 deletions(-)
