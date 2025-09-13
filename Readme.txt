@@ -246,3 +246,46 @@ Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (SIMAN_B3)
 $ git commit -m "branch3 commands"
 [SIMAN_B3 05215d2] branch3 commands
  1 file changed, 217 insertions(+)
+
+
+- BRANCH 4
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (SIMAN_B3)
+$ git checkout SIMAN_B4
+Switched to branch 'SIMAN_B4'
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (SIMAN_B4)
+$ git checkout SIMAN_B3 -- Readme.txt
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (SIMAN_B4)
+$ git commit -m "readme from b3"
+[SIMAN_B4 8ac0fb6] readme from b3
+ 1 file changed, 249 insertions(+)
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (SIMAN_B4)
+$ git rm Test.py
+rm 'Test.py'
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (SIMAN_B4)
+$ git commit -m "remove Test.py"
+[SIMAN_B4 266d5fa] remove Test.py
+ 1 file changed, 2 deletions(-)
+ delete mode 100644 Test.py
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (SIMAN_B4)
+$ git status
+On branch SIMAN_B4
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   Readme.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (SIMAN_B4)
+$ git add Readme.txt
+
+Claresa@claresa09 MINGW64 ~/SIMAN_IT120_Act1 (SIMAN_B4)
+$ git commit -m "branch4 commands"
+[SIMAN_B4 7590821] branch4 commands
+ 1 file changed, 28 insertions(+)
